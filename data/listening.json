@@ -1,0 +1,343 @@
+{
+ "parts": [
+  {
+   "n": 1,
+   "title": "Part 1",
+   "audio": "audio/part1.mp3",
+   "groups": [
+    {
+     "type": "notes",
+     "from": 1,
+     "to": 10,
+     "head": "Questions 1–10",
+     "instr": [
+      "Complete the notes below.",
+      "Write **ONE WORD AND/OR A NUMBER** for each answer."
+     ],
+     "lines": [
+      {
+       "k": "title",
+       "t": "Enquiries on Hot Air Balloon Trip"
+      },
+      {
+       "k": "p",
+       "t": "The lowest price: £ [[1]] per person"
+      },
+      {
+       "k": "p",
+       "t": "Each participant will be given a free [[2]] at the end of the flight."
+      },
+      {
+       "k": "p",
+       "t": "The exact date can only be booked [[3]]."
+      },
+      {
+       "k": "p",
+       "t": "The balloon can fly a maximum height of [[4]] metres."
+      },
+      {
+       "k": "p",
+       "t": "There are no flights at [[5]]."
+      },
+      {
+       "k": "p",
+       "t": "The best time of year to go is in [[6]]."
+      },
+      {
+       "k": "p",
+       "t": "Flights may be cancelled because of bad weather, e.g. [[7]]."
+      },
+      {
+       "k": "p",
+       "t": "It is advised to wear a jacket and a [[8]]."
+      },
+      {
+       "k": "p",
+       "t": "There is no [[9]] restriction for adults."
+      },
+      {
+       "k": "p",
+       "t": "Participants must be able to [[10]] throughout the flight."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Part 2",
+   "audio": "audio/part2.mp3",
+   "groups": [
+    {
+     "type": "box",
+     "from": 11,
+     "to": 15,
+     "head": "Questions 11–15",
+     "instr": [
+      "Which change is proposed for each of the following problem areas?",
+      "Choose **FIVE** answers from the box and write the correct letter, **A–G**, next to questions 11–15."
+     ],
+     "boxTitle": "Proposed changes",
+     "options": {
+      "A": "improve the road surface",
+      "B": "add flowering plants",
+      "C": "provide more bus stops",
+      "D": "plant native trees",
+      "E": "create new grassy areas",
+      "F": "build a noise barrier",
+      "G": "install traffic lights"
+     },
+     "items": [
+      {
+       "n": 11,
+       "t": "Shared access paths"
+      },
+      {
+       "n": 12,
+       "t": "Highway"
+      },
+      {
+       "n": 13,
+       "t": "Housing estate"
+      },
+      {
+       "n": 14,
+       "t": "Local roads"
+      },
+      {
+       "n": 15,
+       "t": "Picnic area"
+      }
+     ]
+    },
+    {
+     "type": "select",
+     "from": 16,
+     "to": 20,
+     "head": "Questions 16–20",
+     "instr": [
+      "Label the plan below.",
+      "Write the correct letter, **A–H**, next to the questions 16–20."
+     ],
+     "img": "img/plan-richlands-station.png",
+     "imgAlt": "Plan of Richlands station with places marked A to H",
+     "letters": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H"
+     ],
+     "items": [
+      {
+       "n": 16,
+       "t": "Park 'n' ride car park"
+      },
+      {
+       "n": 17,
+       "t": "Bus interchange"
+      },
+      {
+       "n": 18,
+       "t": "Bicycle lockers"
+      },
+      {
+       "n": 19,
+       "t": "Showers"
+      },
+      {
+       "n": 20,
+       "t": "Lift"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Part 3",
+   "audio": "audio/part3.mp3",
+   "groups": [
+    {
+     "type": "box",
+     "from": 21,
+     "to": 25,
+     "head": "Questions 21–25",
+     "instr": [
+      "What did the students say about each of the following volcanoes for their presentation?",
+      "Choose **FIVE** answers from the box and write the correct letter, **A–G**, next to Questions 21–25."
+     ],
+     "boxTitle": "Comment",
+     "options": {
+      "A": "need more photos to support",
+      "B": "repeat other people's studies",
+      "C": "inaccurate information",
+      "D": "need first-hand material",
+      "E": "need more details",
+      "F": "no need to talk about it",
+      "G": "check again"
+     },
+     "items": [
+      {
+       "n": 21,
+       "t": "shield volcanoes"
+      },
+      {
+       "n": 22,
+       "t": "stratovolcanoes"
+      },
+      {
+       "n": 23,
+       "t": "rhyolite caldera complexes"
+      },
+      {
+       "n": 24,
+       "t": "monogenetic fields"
+      },
+      {
+       "n": 25,
+       "t": "cinder cones"
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "from": 26,
+     "to": 30,
+     "head": "Questions 26–30",
+     "instr": [
+      "Choose the correct letter, **A**, **B** or **C**."
+     ],
+     "items": [
+      {
+       "n": 26,
+       "q": "In Erica's view, what is wrong with Ian's last presentation?",
+       "options": {
+        "A": "He did not read loud enough.",
+        "B": "He did not understand the main reason.",
+        "C": "He did not provide enough evidence."
+       }
+      },
+      {
+       "n": 27,
+       "q": "What materials do the students agree to add to their presentation?",
+       "options": {
+        "A": "a complete documentary",
+        "B": "photographs included in the handouts",
+        "C": "Internet video clips"
+       }
+      },
+      {
+       "n": 28,
+       "q": "By using extinct and dormant volcanoes, the students try to",
+       "options": {
+        "A": "distinguish between scientific and popular terms.",
+        "B": "distinguish between two different types of volcanoes.",
+        "C": "distinguish whether an eruption is about to happen."
+       }
+      },
+      {
+       "n": 29,
+       "q": "What did the professor say about Erica's last presentation?",
+       "options": {
+        "A": "She carried out an in-depth discussion with other students.",
+        "B": "She did not provide sufficient data.",
+        "C": "She did not fully develop a personal point."
+       }
+      },
+      {
+       "n": 30,
+       "q": "The students both agree that volcanoes",
+       "options": {
+        "A": "haven't caused disastrous outcomes.",
+        "B": "cannot help to reshape the landscape.",
+        "C": "are not fully recognised for their values."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Part 4",
+   "audio": "audio/part4.mp3",
+   "groups": [
+    {
+     "type": "notes",
+     "from": 31,
+     "to": 40,
+     "head": "Questions 31–40",
+     "instr": [
+      "Write **ONE WORD ONLY** in each gap."
+     ],
+     "lines": [
+      {
+       "k": "title",
+       "t": "Meteorology"
+      },
+      {
+       "k": "b",
+       "t": "Elements which produce weather:"
+      },
+      {
+       "k": "sb",
+       "t": "[[31]]"
+      },
+      {
+       "k": "sb",
+       "t": "troposphere"
+      },
+      {
+       "k": "sb",
+       "t": "water vapour"
+      },
+      {
+       "k": "sb",
+       "t": "[[32]]"
+      },
+      {
+       "k": "b",
+       "t": "Different types of cloud formation:"
+      },
+      {
+       "k": "sb",
+       "t": "cumulus is a low cloud layer with white color and [[33]] shape"
+      },
+      {
+       "k": "sb",
+       "t": "stratus is a grey cloud with [[34]] appearance"
+      },
+      {
+       "k": "sb",
+       "t": "[[35]] is considered as ground clouds"
+      },
+      {
+       "k": "sb",
+       "t": "Cirrus is a high cloud layer with wispy, [[36]] shape"
+      },
+      {
+       "k": "sb",
+       "t": "cumulonimbus is the highest cloud layer, connected to the troposphere to [[37]] hailstones, heavy rain, tornadoes, etc."
+      },
+      {
+       "k": "b",
+       "t": "Old assumption: large dust particles —> bigger [[38]] —> more rain"
+      },
+      {
+       "k": "b",
+       "t": "New research: more dust ------> less rain (because water too dispersed to form [[39]]"
+      },
+      {
+       "k": "b",
+       "t": "Conclusion: loss of topsoil in nearby areas —> progressive [[40]] of deserts"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

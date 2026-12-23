@@ -1,0 +1,490 @@
+{
+ "passages": [
+  {
+   "n": 1,
+   "title": "William Gilbert and Magnetism",
+   "sub": "",
+   "paras": [
+    {
+     "l": "A",
+     "t": "The 16th and 17th centuries saw two great pioneers of modern science: Galileo and Gilbert. The impact of their findings is eminent. Gilbert was the first modern scientist, also the accredited father of the science of electricity and magnetism, an Englishman of learning and a physician at the court of Elizabeth. Prior to him, all that was known of electricity and magnetism was what the ancients knew, nothing more than that the lodestone possessed magnetic properties and that amber and jet, when rubbed, would attract bits of paper or other substances of small specific gravity. However, he is less well known than he deserves."
+    },
+    {
+     "l": "B",
+     "t": "Gilbert’s birth pre-dated Galileo. Born in an eminent local family in Colchester County in the UK, on May 24, 1544, he went to grammar school, and then studied medicine at St John’s College, Cambridge, graduating in 1573. Later he travelled in the continent and eventually settled down in London."
+    },
+    {
+     "l": "C",
+     "t": "He was a very successful and eminent doctor. All this culminated in his election as president of the Royal Science Society. He was also appointed personal physician to the Queen (Elizabeth I), and later knighted by the Queen. He faithfully served her until her death. However, he didn’t outlive the Queen for long and died on November 30, 1603, only a few months after his appointment as personal physician to King James."
+    },
+    {
+     "l": "D",
+     "t": "Gilbert was first interested in chemistry but later changed his focus due to the large portion of mysticism of alchemy involved (such as the transmutation of metal). He gradually developed his interest in physics after the great minds of the ancient, particularly about the knowledge the ancient Greeks had about lodestones, strange minerals with the power to attract iron. In the meantime, Britain became a major seafaring nation in 1588 when the Spanish Armada was defeated, opening the way to British settlement of America. British ships depended on the magnetic compass, yet no one understood why it worked. Did the Pole Star attract it, as Columbus once speculated; or was there a magnetic mountain at the pole, as described in Odyssey, which ships would never approach, because the sailors thought its pull would yank out all their iron nails and fittings? For nearly 20 years, William Gilbert conducted ingenious experiments to understand magnetism. His works include On the Magnet, Magnetic Bodies, and the Great Magnet of the Earth."
+    },
+    {
+     "l": "E",
+     "t": "Gilbert’s discovery was so important to modern physics. He investigated the nature of magnetism and electricity. He even coined the word “electric”. The early beliefs of magnetism were also largely entangled with superstitions such as that rubbing garlic on lodestone can neutralise its magnetism, one example being that sailors even believed the smell of garlic would even interfere with the action of compass, which is why helmsmen were forbidden to eat it near a ship’s compass. Gilbert also found that metals can be magnetised by rubbing materials such as fur, plastic or the like on them. He named the ends of a magnet “north pole” and “south pole”. The magnetic poles can attract or repel, depending on polarity. In addition, however, ordinary iron is always attracted to a magnet. Though he started to study the relationship between magnetism and electricity, sadly he didn’t complete it. His research of static electricity using amber and jet only demonstrated that objects with electrical charges can work like magnets attracting small pieces of paper and stuff. It is a French guy named du Fay that discovered that there are actually two electrical charges, positive and negative."
+    },
+    {
+     "l": "F",
+     "t": "He also questioned the traditional astronomical beliefs. Though a Copernican, he didn’t express in his quintessential beliefs whether the earth is at the centre of the universe or in orbit around the sun. However, he believed that stars are not equidistant from the earth but have their own earth-like planets orbiting around them. The earth itself is like a giant magnet, which is also why compasses always point north. They spin on an axis that is aligned with the earth’s polarity. He even likened the polarity of the magnet to the polarity of the earth and built an entire magnetic philosophy on this analogy. In his explanation, magnetism is the soul of the earth. Thus a perfectly spherical lodestone, when aligned with the earth’s poles, would wobble all by itself in 24 hours. Further, he also believed that the sun and other stars wobble just like the earth does around a crystal core, and speculated that the moon might also be a magnet caused to orbit by its magnetic attraction to the earth. This was perhaps the first proposal that a force might cause a heavenly orbit."
+    },
+    {
+     "l": "G",
+     "t": "His research method was revolutionary in that he used experiments rather than pure logic and reasoning like the ancient Greek philosophers did. It was a new attitude towards scientific investigation. Until then, scientific experiments were not in fashion. It was because of this scientific attitude, together with his contribution to our knowledge of magnetism, that a unit of magnetomotive force, also known as magnetic potential, was named Gilbert in his honour. His approach of careful observation and experimentation rather than the authoritative opinion or deductive philosophy of others had laid the very foundation for modern science."
+    }
+   ],
+   "groups": [
+    {
+     "type": "box",
+     "from": 1,
+     "to": 7,
+     "head": "Questions 1–7",
+     "instr": [
+      "Reading Passage 1 has seven paragraphs A-G.",
+      "Choose the correct heading for each paragraph from the list of headings below.",
+      "Write the correct number i-x in boxes 1-7 on your answer sheet."
+     ],
+     "boxTitle": "List of Headings",
+     "options": {
+      "i": "Early years of Gilbert",
+      "ii": "What was new about his scientific research method",
+      "iii": "The development of chemistry",
+      "iv": "Questioning traditional astronomy",
+      "v": "Pioneers of the early science",
+      "vi": "Professional and social recognition",
+      "vii": "Becoming the president of the Royal Science Society",
+      "viii": "The great works of Gilbert",
+      "ix": "His discovery about magnetism",
+      "x": "His change of focus"
+     },
+     "items": [
+      {
+       "n": 1,
+       "t": "Paragraph A"
+      },
+      {
+       "n": 2,
+       "t": "Paragraph B"
+      },
+      {
+       "n": 3,
+       "t": "Paragraph C"
+      },
+      {
+       "n": 4,
+       "t": "Paragraph D"
+      },
+      {
+       "n": 5,
+       "t": "Paragraph E"
+      },
+      {
+       "n": 6,
+       "t": "Paragraph F"
+      },
+      {
+       "n": 7,
+       "t": "Paragraph G"
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "from": 8,
+     "to": 10,
+     "head": "Questions 8–10",
+     "instr": [
+      "Do the following statements agree with the information given in Reading Passage 1?",
+      "In boxes 8-10 on your answer sheet write"
+     ],
+     "legend": [
+      [
+       "TRUE",
+       "if the statement agrees with the information"
+      ],
+      [
+       "FALSE",
+       "if the statement contradicts the information"
+      ],
+      [
+       "NOT GIVEN",
+       "if there is no information on this"
+      ]
+     ],
+     "labels": [
+      "TRUE",
+      "FALSE",
+      "NOT GIVEN"
+     ],
+     "items": [
+      {
+       "n": 8,
+       "t": "He is less famous than he should be."
+      },
+      {
+       "n": 9,
+       "t": "He was famous as a doctor before he was employed by the Queen."
+      },
+      {
+       "n": 10,
+       "t": "He lost faith in the medical theories of his time."
+      }
+     ]
+    },
+    {
+     "type": "multi",
+     "from": 11,
+     "to": 13,
+     "head": "Questions 11–13",
+     "instr": [
+      "Choose **THREE** letters **A-F**.",
+      "Write your answers in boxes 11-13 on your answer sheet."
+     ],
+     "prompt": "Which THREE of the following are parts of Gilbert’s discovery?",
+     "options": {
+      "A": "Metal can be transformed into another.",
+      "B": "Garlic can remove magnetism.",
+      "C": "Metals can be magnetised.",
+      "D": "Stars are at different distances from the earth.",
+      "E": "The earth wobbles on its axis.",
+      "F": "There are two charges of electricity."
+     }
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Leaf-cutting Ants and Fungus",
+   "sub": "",
+   "paras": [
+    {
+     "l": "A",
+     "t": "The ants and their agriculture have been extensively studied over the years, but the recent research has uncovered intriguing new findings about the fungus they cultivate, how they domesticated it and how they cultivate it and preserve it from pathogens. For example, the fungus farms, which the ants were thought to keep free of pathogens, turn out to be vulnerable to a devastating mold, found nowhere else but in ants' nests. To keep the mold in check, the ants long ago made a discovery that would do credit to any pharmaceutical laboratory."
+    },
+    {
+     "l": "B",
+     "t": "Leaf-cutting ants and their fungus farms are a marvel of nature and perhaps the best known example of symbiosis, the mutual dependence of two species. The ants' achievement is remarkable-the biologist Edward O.Wilson has called it “one of the major breakthroughs in animal evolution”-because it allows them to eat, courtesy of their mushroom's digestive powers, the otherwise poisoned harvest of tropical forests whose leaves are laden with terpenoids, alkaloids and other chemicals designed to sicken browsers."
+    },
+    {
+     "l": "C",
+     "t": "Fungus growing seems to have originated only once in evolution, because all gardening ants belong to a single tribe, the descendants of the first fungus farmer. There are more than 200 known species of the attine ant tribe, divided into 12 groups, or genera. The leaf-cutters use fresh vegetation; the other groups, known as the lower attines because their nests are smaller and their techniques more primitive, feed their gardens with detritus like dead leaves, insects and feces. In 1994 a team of four biologists, Ulrich G.Mueller and Ted R.Schultz from Cornell University and Ignacio H.Chapela and Stephen A.Rehner from the United States Department of Agriculture, analyzed the DNA of ant funguses. The common assumption that the funguses are all derived from a single strain, they found, was only half true."
+    },
+    {
+     "l": "D",
+     "t": "The leaf-cutters' fungus was indeed descended from a single strain, propagated clonally, or just by budding, for at least 23 million years. But the lower attine ants used different varieties of the fungus, and in one case a quite separate species, the four biologists discovered. Cameron R.Currie, a Ph. D.student in the University of Toronto, it seemed to Mr. Currie, resembled the monocultures of various human crops, that are very productive for a while and then succumb to some disastrous pathogen, such as the Irish potato blight. Monocultures, which lack the genetic diversity to respond to changing environmental threats, are sitting ducks for parasites. Mr. Currie felt there had to be a parasite in the ant-fungus system. But a century of ant research offered no support for the idea. Textbooks describe how leaf-cutter ants scrupulously weed their gardens of all foreign organisms. “People kept telling me,'You know the ants keep their gardens free of parasites, don't you?”'Mr. Currie said of his efforts to find a hidden interloper."
+    },
+    {
+     "l": "E",
+     "t": "But after three years of sifting through attine ant gardens, Mr. Currie discovered they are far from free of infections. In last month's issue of the Proceedings of the National Academy of Sciences, he and two colleagues, Dr. Mueller and David Malloch, isolated several alien organisms, particularly a family of parasitic molds called Escovopsis. Escovopsis turns out to be a highly virulent pathogen that can devastate a fungus garden in a couple of days. It blooms like a white cloud, with the garden dimly visible underneath. In a day or two the whole garden is enveloped. “Other ants won't go near it and the ants associated with the garden just starve to death,” Dr. Rehner said. “They just seem to give up, except for those that have rescued their larvae.”"
+    },
+    {
+     "l": "F",
+     "t": "Evidently the ants usually manage to keep Escovopsis and other parasites under control. But with any lapse in control, or if the ants are removed, Escovopsis will quickly burst forth. Although new leaf-cutter gardens start off free of Escovopsis, within two years some 60 percent become infected. The discovery of Escovopsis's role brings a new level of understanding to the evolution of the attine ants. “In the last decade, evolutionary biologists have been increasingly aware of the role of parasites as driving forces in evolution,” Dr. Schultz said. There is now a possible reason to explain why the lower attine species keep changing the variety of fungus in their mushroom gardens, and occasionally domesticating new ones-to stay one step ahead of the relentless Escovopsis."
+    },
+    {
+     "l": "G",
+     "t": "Interestingly, Mr. Currie found that the leaf-cutters had in general fewer alien molds in their gardens than the lower attines, yet they had more Escovopsis infections. It seems that the price they pay for cultivating a pure variety of fungus is a higher risk from Escovopsis. But the leaf-cutters may have little alternative: they cultivate a special variety of fungus which, unlike those grown by the lower attines, produces nutritious swollen tips for the ants to eat."
+    },
+    {
+     "l": "H",
+     "t": "Discovery of a third partner in the ant-fungus symbiosis raises the question of how the attine ants, especially the leaf-cutters, keep this dangerous interloper under control. Amazingly enough, Mr. Currie has again provided the answer. “People have known for a hundred years that ants have a whitish growth on the cuticle,” said Dr. Mueller, referring to the insects' body surface. “People would say this is like a cuticular wax. But Cameron was the first one in a hundred years to put these things under a microscope. He saw it was not inert wax. It is alive.” Mr. Currie discovered a specialised patch on the ants' cuticle that harbours a particular kind of bacterium, one well known to the pharmaceutical industry, because it is the source of half the antibiotics used in medicine. From each of 22 species of attine ant studied, Mr. Currie and colleagues isolated a species of Streptomyces bacterium, they reported in Nature in April. The Streptomyces does not have much effect on ordinary laboratory funguses. But it is a potent poisoner of Escovopsis, inhibiting its growth and suppressing spore formation. Because both the leaf-cutters and the lower attines use Streptomyces, the bacterium may have been part of their symbiosis for almost as long as the Escovopsis mold. If so, some Alexander Fleming of an ant discovered antibiotics millions of years before people did. Even now, the ants are accomplishing two feats beyond the powers of human technology. The leaf-cutters are growing a monocultural crop year after year without disaster, and they are using an antibiotic apparently so wisely and prudently that, unlike people, they are not provoking antibiotic resistance in the target pathogen."
+    }
+   ],
+   "groups": [
+    {
+     "type": "box",
+     "from": 14,
+     "to": 19,
+     "head": "Questions 14–19",
+     "instr": [
+      "Match the activities or features of ants below with the options A–C. You may use any letter more than once."
+     ],
+     "options": {
+      "A": "Leaf-cutting ants",
+      "B": "Lower attine ants",
+      "C": "Both leaf-cutting ants and lower attine ants"
+     },
+     "items": [
+      {
+       "n": 14,
+       "t": "can use toxic leaves to feed fungus"
+      },
+      {
+       "n": 15,
+       "t": "build small nests and live with different foreign fungus"
+      },
+      {
+       "n": 16,
+       "t": "use dead vegetation to feed fungus"
+      },
+      {
+       "n": 17,
+       "t": "raise a single fungus which does not live with other varieties of foreigners"
+      },
+      {
+       "n": 18,
+       "t": "normally keep a highly dangerous parasite under control"
+      },
+      {
+       "n": 19,
+       "t": "use special strategies to fight against Escovopsis"
+      }
+     ]
+    },
+    {
+     "type": "select",
+     "from": 20,
+     "to": 24,
+     "head": "Questions 20–24",
+     "instr": [
+      "Which paragraph contains the following information? Write the correct letter, A–H."
+     ],
+     "letters": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H"
+     ],
+     "items": [
+      {
+       "n": 20,
+       "t": "Dangerous outcome of Escovopsis"
+      },
+      {
+       "n": 21,
+       "t": "Risk of growing a single fungus"
+      },
+      {
+       "n": 22,
+       "t": "Comparison of the features of two different nests for feeding gardens"
+      },
+      {
+       "n": 23,
+       "t": "Discovery of significant achievements made by ants earlier than by humans"
+      },
+      {
+       "n": 24,
+       "t": "Advantages of growing a new breed of fungus in the ant farm"
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "from": 25,
+     "to": 26,
+     "head": "Questions 25–26",
+     "instr": [
+      "Choose the correct letter, A, B, C or D."
+     ],
+     "items": [
+      {
+       "n": 25,
+       "q": "What does the author think of Currie’s opinion on the saying “ants keep their gardens free of parasites”?",
+       "options": {
+        "A": "His viewpoint was verified later.",
+        "B": "His earlier study had sufficient evidence immediately.",
+        "C": "There is no detail mentioned in the article.",
+        "D": "His opinion was proved to be wrong later on."
+       }
+      },
+      {
+       "n": 26,
+       "q": "What did scientists find on the skin of ants under the microscope?",
+       "options": {
+        "A": "some white cloud mold embedded in their skin",
+        "B": "that wax is all over their skin",
+        "C": "a substance which is useful to humans",
+        "D": "a substance which suppresses the growth of all fungus"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "The New Zealand writer Margaret Mahy",
+   "sub": "",
+   "paras": [
+    {
+     "l": "",
+     "t": "In a career spanning some fifty years, Margaret Mahy has come to occupy a unique place in New Zealand writing with innovative fiction and original characterisation. In our solidly realist tradition, the linguistic fireworks of Mahy’s children’s fiction and the explorations of human behaviour at the heart of her supernatural teenage fiction stand gloriously alone. Mahy’s clearest heir, I have always thought, is Elizabeth Knox—and maybe the true inheritance there is sheer singularity. Just as there is no one else like Knox in New Zealand writing, Mahy, too, has ventured into imaginative territory unknown to other local writers. So it was with great pleasure that I visited Mahy recently at her Governor’s Bay home to talk about her new book. As with all journalists, she is generous to a fault with her time and attention; and, as always—despite her careful consideration of questions and thoughtful answers—I’m reminded she isn’t truly comfortable making herself or her life the heart of any conversation."
+    },
+    {
+     "l": "",
+     "t": "Certainly, any consideration of the style of Mahy’s novels and picture books throws up some irresistible theories. As a writer committed to supporting herself through her art, she has seldom had the time for formal research. Rather, it has been a matter of going out and finding inspiration from her immediate environment: the writing on the side of a bus; a spelling mistake in a note to herself; the similarity between a cat and a fur hat. But despite these sometimes mundane origins, the settings for her stories are delightfully varied, as these books celebrate the dramatic plot twists and unpredictability of adventures on the high seas or in Antarctica, and also in quite unassuming places like the library or even down the back of a chair at home. Mahy has a lifelong affection for characters who are agents of upheaval and disturbance. Her junior and picture books are peppered with pirates, robbers and lions, though they appear alongside librarians, mothers and children, working against comfortable stereotype. Her fictions often have at their heart a young adult burdened with special powers, such as the ability to cast spells in order to transform their world in supernatural and fantastical ways. Another common feature is that, while the conclusions of her tales are usually predictable, they leave the reader feeling absolutely complete, the moral questions resulting from our hero’s powers having been resolved."
+    },
+    {
+     "l": "",
+     "t": "Many of these themes can be found in her new novel, The Magician of Hoad. The book was begun more than 15 years ago and envisioned as an ‘entire’ fantasy—one set in a fully imagined world with detailed history and complex tribal inter-relationships, a classical hero quest at its heart. The story ballooned at one point to 800 pages and has been through at least two substantial rewrites. Now half its original size, it is a fascinating read—an adventure, a romance, and a gold mine of Mahy literary preoccupations."
+    },
+    {
+     "l": "",
+     "t": "The other splendid Mahy publication this year is a re-issue of Bubble Trouble in a newly illustrated edition. This tongue-twister tale first appeared in 1991, was included in 100 New Zealand Poems (1993) and has been recited by Mahy at countless private and public functions. Perhaps more than any other work, Bubble Trouble is the Mahy that New Zealand children and their parents know so well, the rollicking story of a clown who serves up a joyous torrent of word play and unexpected rhyme. Those connections are four or five deep now. I read The Lion in the Meadow in the School Journal in the late 1960s; my stepdaughter listened to The Boy Who Was Followed Home over and over in the 1970s; my own children sat very still mouthing The Great White Man-Eating Shark in the 80s and 90s; now in the 21st century, my grandchildren have heard Down the Dragon’s Tongue, A Summery Saturday Morning and Dashing Dog many times."
+    },
+    {
+     "l": "",
+     "t": "Of course, readers are important to any working writer, but Mahy’s espousal of the act of reading goes beyond that: a book is not properly finished, she has often said, until it has been read, because a reader brings something important to the book. So, doubtless out of need to build a market—she’s not ignorant of her popularity—but also out of genuine care for that other dynamic part of the author-reader relationship, Mahy has, until recently, kept up a punishing schedule of public appearances."
+    },
+    {
+     "l": "",
+     "t": "Private conversation with Mahy has always been a wild ride—marvellous, in the true sense of the word, the product of a hungry head and an infinite capacity to be astonished. She races away at one stage to consult an encyclopaedia for L.M. Montgomery’s date of death, and speculates about the ‘real’ Montgomery, creator of the ever-popular Anne of Green Gables. Although I’d come to talk about her new book, I couldn’t help but be captivated by her infectious curiosity."
+    },
+    {
+     "l": "",
+     "t": "A few years ago, the writer David Hill told a funny story. Though his writing was, he often conceded, very different from Mahy’s, he had been affected by her peculiarly alert way of looking at the world, particularly the mad, slippery life of language. Once, Hill said, in a motel room, a sign on a door caught his eye: “This door is alarmed.” Mahy would like that, thought Hill. She would enjoy the comedy just below the surface of the formal warning; she would leap immediately to the possibilities for story and language play: “Yes, and this window is concerned, this light fitting is intimidated.” His story was a wonderful comment on Mahy’s vision."
+    }
+   ],
+   "groups": [
+    {
+     "type": "tfng",
+     "from": 27,
+     "to": 31,
+     "head": "Questions 27–31",
+     "instr": [
+      "Do the following statements agree with the claims of the writer?"
+     ],
+     "legend": [
+      [
+       "YES",
+       "if the statement agrees with the claims of the writer"
+      ],
+      [
+       "NO",
+       "if the statement contradicts the claims of the writer"
+      ],
+      [
+       "NOT GIVEN",
+       "if it is impossible to say what the writer thinks about this"
+      ]
+     ],
+     "labels": [
+      "YES",
+      "NO",
+      "NOT GIVEN"
+     ],
+     "items": [
+      {
+       "n": 27,
+       "t": "Mahy and Knox have sometimes criticised each other’s work."
+      },
+      {
+       "n": 28,
+       "t": "Mahy explores the traditional themes of New Zealand literature."
+      },
+      {
+       "n": 29,
+       "t": "Mahy’s children’s books have been more popular than her teenage books."
+      },
+      {
+       "n": 30,
+       "t": "Mahy is welcoming to interviewers."
+      },
+      {
+       "n": 31,
+       "t": "Mahy is at ease speaking about her experiences."
+      }
+     ]
+    },
+    {
+     "type": "summary",
+     "from": 32,
+     "to": 35,
+     "head": "Questions 32–35",
+     "instr": [
+      "Complete the summary using the list of words, **A-I**, below."
+     ],
+     "options": {
+      "A": "disruptive and unpredictable",
+      "B": "everyday",
+      "C": "loveable",
+      "D": "controversial",
+      "E": "exotic and ordinary",
+      "F": "isolated",
+      "G": "unconfident",
+      "H": "unsurprising but satisfying",
+      "I": "magical"
+     },
+     "letters": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I"
+     ],
+     "text": "## Theories about Mahy’s style\nMahy’s determination to earn a living from writing has encouraged her to find the ideas for her work in [[32]] places. The stories themselves are set in locations that are [[33]]. In terms of characterisation, almost all of her books feature unruly people, and very often an adolescent who possesses [[34]] abilities. Finally, the endings of the stories tend to be [[35]]."
+    },
+    {
+     "type": "mcq",
+     "from": 36,
+     "to": 40,
+     "head": "Questions 36–40",
+     "instr": [
+      "Choose the correct letter, **A, B, C** or **D**."
+     ],
+     "items": [
+      {
+       "n": 36,
+       "q": "What does the writer say about The Magician of Hoad?",
+       "options": {
+        "A": "It is partly based on true history.",
+        "B": "It was restructured in the writing process.",
+        "C": "It is quite different from conventional stories.",
+        "D": "It does not reflect the usual themes of Mahy’s work."
+       }
+      },
+      {
+       "n": 37,
+       "q": "According to the writer, Bubble Trouble",
+       "options": {
+        "A": "was first illustrated in 1991.",
+        "B": "is written in plain language.",
+        "C": "is an old favourite for many families.",
+        "D": "has not been read aloud by Mahy before."
+       }
+      },
+      {
+       "n": 38,
+       "q": "The writer’s purpose in the fifth paragraph is to",
+       "options": {
+        "A": "show how Mahy’s style has changed through generations.",
+        "B": "criticise Mahy’s children’s stories for being repetitive.",
+        "C": "describe how new media have changed entertainment.",
+        "D": "illustrate Mahy’s popularity with generations of children."
+       }
+      },
+      {
+       "n": 39,
+       "q": "According to the sixth paragraph, which of the following is true?",
+       "options": {
+        "A": "Readers sometimes do not finish Mahy’s books.",
+        "B": "Mahy actively encourages feedback from readers.",
+        "C": "Readers are necessary in order to complete a book.",
+        "D": "Mahy does not realise how important she is to some readers."
+       }
+      },
+      {
+       "n": 40,
+       "q": "What is the writer doing in the final paragraph?",
+       "options": {
+        "A": "Illustrating Mahy’s view of the world.",
+        "B": "Comparing Mahy with another writer.",
+        "C": "Correcting a misconception about Mahy.",
+        "D": "Suggesting reasons for Mahy’s approach."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
