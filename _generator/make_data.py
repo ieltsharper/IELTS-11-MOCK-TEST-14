@@ -1,4 +1,4 @@
-"""Writes data/listening.json and data/reading.json for IELTS 11 | MOCK TEST 14.
+"""Writes data/listening.json and data/reading.json for MOCK TEST 14.
 
 Listening: Part 1 Recent Actual Test 7, Test 3 (hot air balloon trip); Part 2 Actual Test Vol 7 Test 9 (Richlands
 station); Part 3 Recent Actual Test 7, Test 1 (volcanoes); Part 4 Actual Test 24 (meteorology).
